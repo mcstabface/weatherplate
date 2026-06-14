@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "weatherplate-generator"
+version = "0.1.0"
+description = "GPU-side ComfyUI generator and publisher for Weatherplate base artwork."
+requires-python = ">=3.11"
+dependencies = [
+  "Pillow>=10",
+  "requests>=2.31",
+]
+
+[project.scripts]
+weatherplate-generator = "weatherplate_generator.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

@@ -1,0 +1,19 @@
+{
+  "location_name": "Bluffton, South Carolina",
+  "latitude": 32.2371,
+  "longitude": -80.8604,
+  "observation_time": "2026-06-13T08:30:00-04:00",
+  "temperature_c": 27.2,
+  "humidity_percent": 78,
+  "pressure_hpa": 1014.2,
+  "wind_speed_kph": 13.5,
+  "wind_direction_degrees": 185,
+  "cloud_cover_percent": 62,
+  "precipitation_probability_percent": 34,
+  "condition": "Partly cloudy",
+  "sunrise": "2026-06-13T06:16:00-04:00",
+  "sunset": "2026-06-13T20:30:00-04:00",
+  "moon_phase_name": "Waning Crescent",
+  "moon_illumination_percent": 8
+}
+

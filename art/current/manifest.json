@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-06-14T08:00:00Z",
+  "generation_status": "success",
+  "generator_host": "placeholder-local",
+  "prompt_summary": "Muted Lowcountry marsh watercolor placeholder for Pi-side compositing.",
+  "schema_version": 1,
+  "seed": 42,
+  "sha256": "86808900463066782547c249e0187cae288b02f301acbdb4c3bc21777f9e9f3b",
+  "source_height": 900,
+  "source_width": 1400,
+  "weather_scene": "humid",
+  "workflow_name": "weatherplate-placeholder-base-art",
+  "workflow_version": "0.1.0"
+}

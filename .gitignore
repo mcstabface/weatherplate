@@ -1,0 +1,31 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+build/
+dist/
+
+output/*
+!output/.gitkeep
+!output/archive/
+!output/archive/.gitkeep
+
+# Machine-specific configuration
+generator/config.toml
+
+# Generator runtime output
+generator/archive/
+generator/staging/
+generator/output/
+generator/generator/
+
+# Rendered output
+output/*.png
+output/debug/
+
+# Local workflow scratch export
+workflow_api.json

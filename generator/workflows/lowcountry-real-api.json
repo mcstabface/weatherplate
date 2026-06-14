@@ -1,0 +1,116 @@
+{
+  "3": {
+    "inputs": {
+      "seed": 692967394230340,
+      "steps": 28,
+      "cfg": 6.5,
+      "sampler_name": "dpmpp_2m",
+      "scheduler": "karras",
+      "denoise": 1,
+      "model": [
+        "4",
+        0
+      ],
+      "positive": [
+        "6",
+        0
+      ],
+      "negative": [
+        "7",
+        0
+      ],
+      "latent_image": [
+        "5",
+        0
+      ]
+    },
+    "class_type": "KSampler",
+    "_meta": {
+      "title": "KSampler"
+    }
+  },
+  "4": {
+    "inputs": {
+      "ckpt_name": "juggernautXL_ragnarokBy.safetensors"
+    },
+    "class_type": "CheckpointLoaderSimple",
+    "_meta": {
+      "title": "Load Checkpoint"
+    }
+  },
+  "5": {
+    "inputs": {
+      "width": 1216,
+      "height": 832,
+      "batch_size": 1
+    },
+    "class_type": "EmptyLatentImage",
+    "_meta": {
+      "title": "Empty Latent Image"
+    }
+  },
+  "6": {
+    "inputs": {
+      "text": "Lowcountry South Carolina salt marsh at humid summer dawn,\na winding tidal creek through dense spartina grass,\ndistant palmetto and pine silhouettes,\nlarge layered blue-gray cloud formations,\nwarm ochre light breaking through humid haze,\nvintage scientific weather atlas illustration,\nwatercolor and lithographic print,\naged warm ivory paper,\nmuted marsh green, blue-gray, ochre and restrained rust-red palette,\nnatural atmospheric perspective,\nsubtle pigment granulation,\ndelicate print texture,\nmuseum-quality field plate,\nbeautiful restrained composition,\nwide landscape view,\nno text,\nno labels,\nno border,\nno frame,\nno infographic,\nno modern structures,\nno people",
+      "clip": [
+        "4",
+        1
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Prompt)"
+    }
+  },
+  "7": {
+    "inputs": {
+      "text": "text, letters, words, captions, labels, typography, border, frame,\ndashboard, user interface, infographic, geometric flat shapes,\npolygon art, vector art, clip art, low-detail illustration,\nmodern buildings, roads, people, boats, vehicles,\nphotographic realism, oversaturated colors, neon colors,\nfloating objects, duplicated trees, malformed horizon,\ncartoon, anime, logo, watermark, signature, artist signature, handwriting, script, inscription,\nprinted caption, footer text, museum label, plate title,\nwatermark, provenance mark",
+      "clip": [
+        "4",
+        1
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Prompt)"
+    }
+  },
+  "8": {
+    "inputs": {
+      "samples": [
+        "3",
+        0
+      ],
+      "vae": [
+        "4",
+        2
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode"
+    }
+  },
+  "9": {
+    "inputs": {
+      "filename_prefix": "Weatherplate_20260614T144727Z_107e1c",
+      "images": [
+        "8",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Save Image"
+    }
+  },
+  "10": {
+    "inputs": {
+      "ckpt_name": "juggernautXL_ragnarokBy.safetensors"
+    },
+    "class_type": "CheckpointLoaderSimple",
+    "_meta": {
+      "title": "Load Checkpoint"
+    }
+  }
+}

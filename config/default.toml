@@ -1,0 +1,18 @@
+[plate]
+width = 1600
+height = 1200
+output_path = "output/sample-plate.png"
+plate_number = "I"
+seed = 42
+palette_name = "lowcountry"
+show_metadata = true
+render_mode = "composite"
+base_image_path = "art/current/base-art.png"
+artwork_processing = "preserve"
+color_grade_strength = 0.0
+weather_overlay_strength = 0.45
+paper_texture_strength = 0.42
+crop_anchor_x = 0.5
+crop_anchor_y = 0.55
+minimum_base_width = 800
+minimum_base_height = 600
